@@ -1,0 +1,19 @@
+.student{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+#hero{
+
+background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+
+url('https://framerusercontent.com/images/Ot9q0QjR45DcdJ6NS3zy0KUn3I.jpg') center/cover;
+
+}
+.hero , section{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
